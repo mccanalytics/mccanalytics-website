@@ -1,0 +1,87 @@
+====== Frequently Asked Questions ======
+
+===== General =====
+
+=== Does the app work offline? ===
+
+Yes! GoldenBoot works completely offline. All data is stored locally on your device, so you can track statistics anytime, anywhere.
+
+=== Is my data backed up automatically? ===
+
+GoldenBoot stores all data locally on your device. You can create manual backup files at any time and save them to your preferred cloud storage. The app reminds you every 30 days to back up.
+
+See [[goldenboot:backup|Backup & Restore]] for details.
+
+=== Can I use GoldenBoot on multiple devices? ===
+
+Data is stored locally on each device. To transfer data, export a backup from one device and import it on the other. iCloud sync is on the roadmap for a future update.
+
+===== Players & Rosters =====
+
+=== How many players can I add? ===
+
+  * **Free tier:** Up to 22 players
+  * **Premium:** Unlimited players
+
+=== Can I import players from a spreadsheet? ===
+
+Yes, GoldenBoot supports batch player import from CSV and text files. Go to **Settings** → **Import Players**.
+
+=== Can I track multiple teams or seasons? ===
+
+You can track player statistics across multiple seasons and filter reports by date range to view season-specific data.
+
+===== Matches & Statistics =====
+
+=== Can I edit match statistics after they're saved? ===
+
+Yes, you can always go back and edit match data. Select the match from your matches list and tap **Edit** to make changes.
+
+=== What statistics can I track? ===
+
+GoldenBoot tracks goals, assists, shots, shots on target, corner kicks, free kicks, penalty kicks, offsides, cards, minutes played, and more. Goalkeepers have additional stats like saves, clean sheets, and distribution.
+
+See [[goldenboot:statistics|Statistics Overview]] for the complete list.
+
+=== How are averages and percentages calculated? ===
+
+  * **Shot Accuracy** = Shots on Target / Total Shots
+  * **Conversion Rate** = Goals / Total Shots
+  * **Save Percentage** = Saves / (Saves + Goals Allowed)
+  * **Goals Against Average** = Goals Allowed / Matches Played
+
+All computed stats update automatically when you enter match data.
+
+===== Reports =====
+
+=== How do I share reports with parents or coaches? ===
+
+Generate a PDF report from the Reports tab and use the share button to send via email, Messages, AirDrop, or any other sharing method. Reports are professionally formatted and ready to distribute.
+
+=== What report types are available? ===
+
+Player Statistics, Match Summary, Goalkeeper, Set Piece, and Season Summary reports. See [[goldenboot:reports|Reports & PDF Export]] for details.
+
+===== Subscription =====
+
+=== What's included in the free version? ===
+
+22 players, 5 opponents, 10 matches, full statistics tracking, PDF reports, and backup/restore. See [[goldenboot:subscription|Free vs Premium]] for the full comparison.
+
+=== Does one subscription cover both apps? ===
+
+Yes! One Premium subscription purchased in GoldenBoot also unlocks [[sideline:start|GoldenBoot Sideline]]. No separate purchase needed.
+
+=== How do I cancel my subscription? ===
+
+Subscriptions are managed through Apple. Go to **Settings** → **Apple ID** → **Subscriptions** → **GoldenBoot Premium** → **Cancel**.
+
+===== Sideline =====
+
+=== Do I need Sideline to use GoldenBoot? ===
+
+No. GoldenBoot is a complete standalone app. Sideline is an optional companion for coaches who want to track stats live during matches on their iPad.
+
+=== How do I get my roster into Sideline? ===
+
+Export your roster from GoldenBoot Settings, then import it in Sideline. See [[goldenboot:sideline-integration|Sideline Integration]] for step-by-step instructions.

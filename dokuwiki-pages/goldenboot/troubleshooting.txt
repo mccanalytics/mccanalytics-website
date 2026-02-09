@@ -1,0 +1,57 @@
+====== Troubleshooting ======
+
+===== Common Issues and Solutions =====
+
+=== App Crashes When Opening ===
+
+  - Restart your device
+  - Check for app updates in the App Store
+  - Ensure iOS is up to date (**Settings** → **General** → **Software Update**)
+  - If the problem persists, export a backup, then delete and reinstall the app
+
+=== Data Not Showing on Another Device ===
+
+  - Export a backup from your primary device
+  - Transfer the backup file to your other device (via AirDrop, email, or cloud storage)
+  - Import the backup on the new device
+  - Data should now be available on both devices
+
+=== Cannot Export PDF ===
+
+  - Check available storage space on your device
+  - Ensure you have granted necessary permissions
+  - Try exporting a smaller date range
+  - Restart the app and try again
+
+=== Statistics Not Calculating Correctly ===
+
+  - Verify all match data was entered correctly
+  - Check that player minutes played don't exceed match duration
+  - Review substitution timings for accuracy
+  - Pull down on the statistics screen to refresh
+
+=== Subscription Not Recognized ===
+
+  - Go to **Settings** → **Subscription** → **Restore Purchases**
+  - Ensure you're signed in with the Apple ID that purchased the subscription
+  - Check your subscription status in **iOS Settings** → **Apple ID** → **Subscriptions**
+  - Restart the app after restoring
+
+=== Sideline Not Seeing My Roster ===
+
+  - Make sure both apps are installed on the same device
+  - In GoldenBoot, go to **Settings** and tap **Export Roster for Sideline**
+  - In Sideline, tap **Import from GoldenBoot**
+  - Verify you have an active Premium subscription
+
+=== Sideline Match Not Importing ===
+
+  - Make sure the match was saved in Sideline (not just tracked)
+  - In GoldenBoot, go to **Settings** → **Import Matches from Sideline**
+  - Check that both apps have the same App Group (this is automatic)
+
+<WRAP important>
+**Still having issues?** Contact support with your device model, iOS version, and a detailed description of the problem. Screenshots are always helpful.
+
+Email: [[goldenboot@mccanalytics.com|goldenboot@mccanalytics.com]]
+</WRAP>

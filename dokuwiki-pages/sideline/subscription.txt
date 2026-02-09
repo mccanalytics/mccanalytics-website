@@ -1,0 +1,43 @@
+====== Free vs Premium (Sideline) ======
+
+Sideline works standalone for free. Premium features are unlocked through a [[goldenboot:subscription|GoldenBoot Premium]] subscription.
+
+===== Free Tier =====
+
+^ Feature ^ Available ^
+| Create rosters manually | Yes |
+| Full match tracking (timer, subs, stats) | Yes |
+| Track scores and periods | Yes |
+| Contact support | Yes |
+| Import rosters from GoldenBoot | No |
+| Save match history | No |
+| Browse saved matches | No |
+| Export matches to GoldenBoot | No |
+| PDF match reports | No |
+
+===== Premium =====
+
+^ Feature ^ Available ^
+| All free features | Yes |
+| Import rosters from GoldenBoot | Yes |
+| Save match history | Yes |
+| Browse saved matches | Yes |
+| Export matches to GoldenBoot | Yes |
+| PDF match reports | Yes |
+
+===== How Subscription Works =====
+
+  * **Subscribe in GoldenBoot** — Sideline does not sell subscriptions directly
+  * The subscription status is **shared automatically** between both apps via App Groups
+  * One subscription unlocks both apps
+  * Pricing: **$4.99/month** or **$49.99/year**
+
+===== Restoring Purchases =====
+
+If Sideline doesn't recognize your subscription:
+
+  - Open the **Settings** menu in Sideline
+  - Tap **Restore Purchases**
+  - The subscription status will refresh
+
+If issues persist, open GoldenBoot first to verify your subscription is active, then reopen Sideline.

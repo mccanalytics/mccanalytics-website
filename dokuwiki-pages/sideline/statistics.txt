@@ -1,0 +1,50 @@
+====== Statistics Entry ======
+
+Track detailed statistics for every player in real-time during the match.
+
+===== Entering Stats =====
+
+Tap a player to expand their stat entry panel. Use the **+** and **-** buttons to increment or correct stats.
+
+===== Field Player Stats =====
+
+^ Statistic ^ Description ^
+| Goals | Goals scored |
+| Assists | Passes leading to goals |
+| Shots | Total shots taken |
+| Shots on Target | Shots on frame |
+| Corner Kicks | Corners taken |
+| Offside | Offside calls |
+| Direct Free Kicks | Direct free kicks taken |
+| Indirect Free Kicks | Indirect free kicks taken |
+| Penalty Kicks Attempted | Penalties taken |
+| Penalty Kicks Converted | Penalties scored |
+| Yellow Cards | Cautions |
+| Red Cards | Dismissals |
+| Minutes Played | Tracked automatically |
+
+===== Goalkeeper Stats =====
+
+^ Statistic ^ Description ^
+| Saves | Shots stopped |
+| Goals Allowed | Goals conceded |
+| Touches | Total ball touches |
+| Catches | Balls caught |
+| Errors | Mistakes leading to chances |
+| Clean Sheet | Toggle on/off |
+| Penalty Kicks Faced | Penalties faced |
+| Penalty Kicks Saved | Penalties stopped |
+| Punts | Punts taken |
+| Goal Kicks | Goal kicks taken |
+| Rolls/Throws | Distribution by hand |
+| Yellow/Red Cards | Cards received |
+| Minutes Played | Tracked automatically |
+
+===== Tips for Live Tracking =====
+
+<WRAP tip>
+  * **Keep it simple during play** — focus on goals, assists, and cards in real-time. Fill in shots and other details at halftime or after the match.
+  * **Use the minus button** to quickly correct mistakes — no need to stress about perfect entry during play.
+  * **Goalkeepers are separate** — their stat panel has different fields tailored for keepers.
+  * **Minutes played tracks automatically** — you don't need to enter this manually.
+</WRAP>

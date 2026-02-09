@@ -1,0 +1,55 @@
+====== Sideline FAQ ======
+
+===== General =====
+
+=== Do I need GoldenBoot to use Sideline? ===
+
+No. Sideline works standalone with the free tier. You can create rosters manually and track full matches without GoldenBoot. Premium features (roster import, match saving, PDF reports) require a GoldenBoot subscription.
+
+=== Does Sideline work on iPhone? ===
+
+Sideline is optimized for iPad in landscape mode. While it may run on iPhone, the interface is designed for the larger iPad screen for maximum sideline visibility.
+
+=== Does Sideline work offline? ===
+
+Yes! All tracking happens locally. No internet connection is required during the match.
+
+=== What happens to my data when I close the app? ===
+
+Sideline is stateless by design. Match data exists in memory while the app is open. **You must save the match** (Premium) before closing the app, or the data will be lost. Free tier users can track a full match but cannot save it for later.
+
+===== Match Tracking =====
+
+=== Can I pause the game clock? ===
+
+Yes. Tap **Pause** at any time. All player timers pause as well. Tap **Resume** to continue.
+
+=== Can I make multiple substitutions at once? ===
+
+Yes. Tap **IN** on multiple bench players to queue them, then tap **OUT** on the players being replaced. The queue handles multiple pending subs.
+
+=== Can I correct a stat mistake during the match? ===
+
+Yes. Every stat has a **-** button next to the **+** button. Tap minus to correct any accidental entries.
+
+=== Does minutes played track automatically? ===
+
+Yes. Playing time starts when a player goes on the field and stops when they come off. It only accumulates while the game clock is running.
+
+===== Premium & Subscription =====
+
+=== How do I get Premium in Sideline? ===
+
+Subscribe in the main **GoldenBoot** app. The subscription is shared automatically between both apps. Sideline does not sell subscriptions directly.
+
+=== Can I save matches without Premium? ===
+
+No. Match saving, browsing history, PDF reports, and GoldenBoot sync are Premium features. Free tier users can track a full match during a session but cannot save it.
+
+=== I subscribed but Sideline still shows free ===
+
+  - Open **GoldenBoot** first to make sure the subscription status is written
+  - In Sideline, go to Settings → **Restore Purchases**
+  - Close and reopen Sideline
+
+See [[sideline:goldenboot-integration|GoldenBoot Integration]] for more troubleshooting.

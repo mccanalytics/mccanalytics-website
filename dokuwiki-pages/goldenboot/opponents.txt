@@ -1,0 +1,29 @@
+====== Opponent Management ======
+
+Track every team you play against and view your record against each opponent.
+
+===== Adding an Opponent =====
+
+  - Navigate to the **Opponents** tab
+  - Tap the **+** button
+  - Enter the **team name** and **location**
+  - Tap **Save**
+
+===== Opponent Records =====
+
+Tap any opponent to view:
+
+  * **Match History** — All matches played against this team
+  * **Win/Loss/Draw Record** — Your overall record vs this opponent
+  * **Goals For/Against** — Scoring summary
+
+===== Using Opponents in Matches =====
+
+When you create a new match, you'll select from your opponent list. This links the match to the opponent's record and automatically updates their win/loss/draw totals.
+
+===== Free Tier Limits =====
+
+  * **Free:** Up to 5 opponents
+  * **Premium:** Unlimited opponents
+
+See [[goldenboot:subscription|Free vs Premium]] for details.

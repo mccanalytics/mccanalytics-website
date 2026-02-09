@@ -1,0 +1,46 @@
+====== Roster Management ======
+
+Sideline supports two ways to build your match-day roster.
+
+===== Free Tier: Create Roster Manually =====
+
+  - Tap **Create Roster** on the main screen
+  - Tap **Add Player** for each player:
+    * Enter **name** and **jersey number**
+    * Set **position** (optional)
+    * Toggle **Goalkeeper** switch for keepers
+  - Players appear in your roster immediately
+
+You can also **Bulk Add** multiple players at once.
+
+===== Premium: Import from GoldenBoot =====
+
+If you have a Premium subscription:
+
+  - In **GoldenBoot**, go to **Settings** → **Export Roster for Sideline**
+  - In **Sideline**, tap **Import from GoldenBoot**
+  - Browse available rosters and select one
+  - Your full roster loads instantly with all details:
+    * Names and jersey numbers
+    * Positions
+    * Goalkeeper flags
+    * Player tags
+
+===== Player Sort Order =====
+
+Customize how players are listed:
+
+  * **By Jersey Number** (default)
+  * **By First Name**
+  * **Goalkeepers First, Then Number**
+  * **Goalkeepers First, Then Name**
+
+Change the sort order in the Settings menu. Your preference is saved between sessions.
+
+===== Marking Starters =====
+
+Before starting a match, mark your starting players:
+
+  - Tap a player to toggle them as a **starter**
+  - Starters are visually highlighted
+  - Their playing time begins when you start the match clock

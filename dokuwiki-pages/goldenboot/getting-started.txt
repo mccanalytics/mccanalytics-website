@@ -1,0 +1,67 @@
+====== Getting Started with GoldenBoot ======
+
+===== System Requirements =====
+
+  * **iOS Version:** iOS 18.6 or later
+  * **Devices:** iPhone and iPad
+  * **Storage:** Minimum 50 MB available space
+
+===== Installation =====
+
+  - Open the **App Store** on your iPhone or iPad
+  - Search for "**GoldenBoot**"
+  - Tap **Get** and authenticate with Face ID, Touch ID, or your Apple ID password
+  - Once installed, tap **Open** or find the GoldenBoot icon on your home screen
+
+===== First Launch =====
+
+When you first open GoldenBoot, you'll see the Welcome screen:
+
+  - Enter your **team name**
+  - The main tab bar will appear with five tabs:
+    * **Players** — Manage your roster
+    * **Opponents** — Track teams you play against
+    * **Matches** — Record match results and stats
+    * **Reports** — Generate PDF reports and analytics
+    * **Settings** — App configuration, backups, and subscription
+
+===== Quick Start Guide =====
+
+=== 1. Build Your Roster ===
+
+  - Tap the **Players** tab
+  - Tap **+** to add a player
+  - Enter name, jersey number, and position
+  - Toggle the **Goalkeeper** switch for keepers
+  - Repeat for all players on your team
+
+See [[goldenboot:players|Player Management]] for full details.
+
+=== 2. Add Your Opponents ===
+
+  - Tap the **Opponents** tab
+  - Tap **+** to add an opponent
+  - Enter the team name and location
+
+See [[goldenboot:opponents|Opponent Management]] for full details.
+
+=== 3. Record a Match ===
+
+  - Tap the **Matches** tab
+  - Tap **+** to create a new match
+  - Select the opponent, enter the date, score, and location
+  - After saving, tap the match and then **Add Stats** to enter player statistics
+
+See [[goldenboot:matches|Match Tracking & Stats Entry]] for full details.
+
+=== 4. Generate Reports ===
+
+  - Tap the **Reports** tab
+  - Choose a report type (Player, Season, Goalkeeper, Set Piece, Match Summary)
+  - Generate and share as PDF
+
+See [[goldenboot:reports|Reports & PDF Export]] for full details.
+
+<WRAP tip>
+Regularly export your data backups to ensure your statistics are safely stored. GoldenBoot reminds you every 30 days.
+</WRAP>

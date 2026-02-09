@@ -1,0 +1,54 @@
+====== GoldenBoot Integration ======
+
+Sideline integrates seamlessly with the main [[goldenboot:start|GoldenBoot]] app. This requires a Premium subscription.
+
+===== Overview =====
+
+  * **GoldenBoot** manages your team (rosters, opponents, season data, reports)
+  * **Sideline** handles game day (live tracking, subs, real-time stats)
+  * Data flows between both apps automatically via App Groups
+
+===== Game Day Workflow =====
+
+=== Before the Match ===
+
+  - In **GoldenBoot**: Go to **Settings** → **Export Roster for Sideline**
+  - In **Sideline**: Tap **Import from GoldenBoot** → Select your roster
+  - Select your **opponent** from the synced opponent list
+
+=== During the Match ===
+
+  - Track the match in Sideline (timer, subs, stats)
+  - All tracking happens in real-time on your iPad
+
+=== After the Match ===
+
+  - In **Sideline**: Tap **Save Match**
+  - In **GoldenBoot**: Go to **Settings** → **Import Matches from Sideline**
+  - The match appears in GoldenBoot with all player stats populated
+  - Generate season reports, review career totals, and analyze trends
+
+===== What Gets Synced =====
+
+^ Data ^ Direction ^ Details ^
+| Player Roster | GoldenBoot → Sideline | Names, jersey numbers, positions, GK flags, tags |
+| Opponents | GoldenBoot → Sideline | Team names, locations |
+| Match Stats | Sideline → GoldenBoot | Full match with all player and goalkeeper stats |
+| Subscription | GoldenBoot → Sideline | Premium status shared automatically |
+
+===== Troubleshooting =====
+
+=== Roster not appearing in Sideline ===
+  - Make sure you exported the roster from GoldenBoot first
+  - Both apps must be installed on the same device (or same Apple ID)
+  - Verify your Premium subscription is active
+
+=== Match not importing in GoldenBoot ===
+  - Ensure the match was **saved** in Sideline (not just tracked)
+  - Go to GoldenBoot **Settings** → **Import Matches from Sideline**
+  - Try closing and reopening GoldenBoot
+
+=== Subscription not recognized ===
+  - Open GoldenBoot first to verify your subscription
+  - In Sideline, go to Settings → **Restore Purchases**
+  - Both apps check independently, but GoldenBoot must write the status first

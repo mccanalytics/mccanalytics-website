@@ -1,0 +1,22 @@
+====== MCC Analytics Documentation ======
+
+Welcome to the MCC Analytics documentation wiki. Here you'll find user manuals, guides, and support resources for our products.
+
+===== Our Apps =====
+
+^ App ^ Description ^ Link ^
+| **GoldenBoot** | Complete soccer statistics tracker for coaches and teams | [[goldenboot:start|GoldenBoot Manual]] |
+| **GoldenBoot Sideline** | Live match tracking companion app for iPad | [[sideline:start|Sideline Manual]] |
+
+===== Quick Links =====
+
+  * [[goldenboot:getting-started|Getting Started with GoldenBoot]]
+  * [[sideline:getting-started|Getting Started with Sideline]]
+  * [[goldenboot:faq|Frequently Asked Questions]]
+  * [[goldenboot:subscription|Free vs Premium]]
+
+===== Support =====
+
+  * **Email:** [[goldenboot@mccanalytics.com|goldenboot@mccanalytics.com]]
+  * **Website:** [[https://goldenboot.mccanalytics.com|goldenboot.mccanalytics.com]]
+  * **Privacy Policy:** [[https://goldenboot.mccanalytics.com/privacy-policy.html|Privacy Policy]]

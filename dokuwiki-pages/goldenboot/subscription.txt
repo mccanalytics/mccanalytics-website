@@ -1,0 +1,68 @@
+====== Free vs Premium ======
+
+GoldenBoot is free to get started. Premium unlocks unlimited usage and companion app access.
+
+===== Free Tier =====
+
+Get started at no cost with generous limits:
+
+^ Feature ^ Free Limit ^
+| Players | Up to 22 |
+| Opponents | Up to 5 |
+| Matches | Up to 10 |
+| Statistics Tracking | Full access |
+| PDF Reports | Full access |
+| Backup & Restore | Full access |
+| GoldenBoot Sideline | Not available |
+
+===== Premium =====
+
+Upgrade to Premium for unlimited access:
+
+^ Feature ^ Premium ^
+| Players | Unlimited |
+| Opponents | Unlimited |
+| Matches | Unlimited |
+| Statistics Tracking | Full access |
+| PDF Reports | Full access |
+| Backup & Restore | Full access |
+| GoldenBoot Sideline | Full access |
+
+===== Pricing =====
+
+  * **Monthly:** $4.99/month
+  * **Yearly:** $49.99/year (save 20%)
+
+===== How to Subscribe =====
+
+  - When you reach a free tier limit, the **Paywall** screen appears automatically
+  - Or go to **Settings** → **Subscription**
+  - Choose Monthly or Yearly
+  - Confirm with Face ID, Touch ID, or Apple ID password
+  - Premium features unlock immediately
+
+===== Restore Purchases =====
+
+If you've already subscribed (e.g., after reinstalling the app):
+
+  - Go to **Settings** → **Subscription**
+  - Tap **Restore Purchases**
+  - Your subscription will be verified and restored
+
+===== Sideline Access =====
+
+One subscription unlocks both **GoldenBoot** and **[[sideline:start|GoldenBoot Sideline]]**. The subscription status is shared automatically between both apps — no need to subscribe separately.
+
+See [[goldenboot:sideline-integration|Sideline Integration]] for details on how the two apps work together.
+
+===== Cancellation =====
+
+Subscriptions are managed through Apple:
+
+  - Open **Settings** on your iPhone/iPad
+  - Tap your **Apple ID** at the top
+  - Tap **Subscriptions**
+  - Select **GoldenBoot Premium**
+  - Tap **Cancel Subscription**
+
+You'll retain Premium access until the end of your current billing period.

@@ -1,0 +1,52 @@
+====== Backup & Restore ======
+
+Your data is valuable. GoldenBoot provides tools to keep it safe with manual backups, restore capability, and data export.
+
+===== Creating a Backup =====
+
+  - Go to **Settings**
+  - Tap **Backup**
+  - A backup file (JSON format) is created
+  - Use the share sheet to save it:
+    * Save to **Files** app
+    * Send via **Email** or **AirDrop**
+    * Upload to **iCloud Drive**, **Google Drive**, etc.
+
+===== Restoring from Backup =====
+
+  - Go to **Settings**
+  - Tap **Restore**
+  - Select your backup file
+  - Confirm the restore
+  - All data will be restored from the backup
+
+<WRAP important>
+Always create a backup before updating to a new version or transferring data between devices. Restoring will replace your current data with the backup contents.
+</WRAP>
+
+===== Backup Reminders =====
+
+GoldenBoot reminds you to back up every **30 days**. When the reminder appears:
+
+  - Tap **Back Up Now** to create a backup
+  - Or dismiss to be reminded later
+
+===== CSV Export =====
+
+Export your data as CSV files for use in spreadsheets:
+
+  - Go to **Settings** → **Export**
+  - Choose **CSV** format
+  - The file can be opened in Excel, Google Sheets, or any spreadsheet application
+  - Share via email, AirDrop, or save to Files
+
+===== Data Storage =====
+
+  * All data is stored **locally on your device**
+  * Data is **deleted if you delete the app**
+  * GoldenBoot works **completely offline**
+  * No account or cloud service required
+
+<WRAP tip>
+Keep at least one recent backup saved to a cloud service (iCloud, Google Drive, Dropbox) so your stats are safe even if something happens to your device.
+</WRAP>
