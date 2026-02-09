@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCC Analytics - Sports Technology</title>
+    <meta name="description" content="MCC Analytics builds smart tools for coaches and teams. Home of GoldenBoot and GoldenBoot Sideline for soccer statistics tracking.">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F5E6A3;
+            --dark: #1A1A2E;
+            --dark-mid: #16213E;
+            --dark-light: #0F3460;
+            --white: #FFFFFF;
+            --gray: #B0B0B0;
+            --gray-light: #E0E0E0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+            background-color: var(--dark);
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        nav a {
+            color: var(--gray-light);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 6rem 5% 4rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Products */
+        .products {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .products h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 3rem;
+            color: var(--gray-light);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--dark-mid);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: border-color 0.3s, transform 0.2s;
+        }
+
+        .product-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .product-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 14px;
+            margin-bottom: 1.25rem;
+            overflow: hidden;
+        }
+
+        .product-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-card .subtitle {
+            color: var(--gold);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .product-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .product-card ul {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-card ul li {
+            color: var(--gray-light);
+            font-size: 0.9rem;
+            padding: 0.3rem 0;
+        }
+
+        .product-card ul li::before {
+            content: "  ";
+            margin-right: 0.5rem;
+        }
+
+        .product-link {
+            display: inline-block;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
+        }
+
+        .product-link:hover {
+            opacity: 0.8;
+        }
+
+        .product-link::after {
+            content: " \2192";
+        }
+
+        /* About */
+        .about {
+            padding: 4rem 5%;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .about p {
+            color: var(--gray);
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 4rem 5%;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact p {
+            color: var(--gray);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 5% 2rem;
+            color: var(--gray);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            max-width: 1200px;
+            margin: 2rem auto 0;
+        }
+
+        footer a {
+            color: var(--gray);
+            text-decoration: none;
+            margin: 0 0.75rem;
+        }
+
+        footer a:hover {
+            color: var(--gold);
+        }
+
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.25rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav a {
+                margin-left: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/"><img src="images/logov2_white.png" alt="MCC Analytics" class="logo"></a>
+        <div>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Smart Tools for <span>Coaches & Teams</span></h1>
+        <p>We build apps that help soccer coaches track performance, manage rosters, and make data-driven decisions.</p>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="product-icon"><img src="images/goldenboot_icon.png" alt="GoldenBoot"></div>
+                <h3>GoldenBoot</h3>
+                <div class="subtitle">Team Management</div>
+                <p>The complete soccer statistics tracker for coaches. Manage rosters, record match stats, and generate detailed reports across your entire season.</p>
+                <ul>
+                    <li>Player roster and opponent management</li>
+                    <li>Match-by-match stat tracking</li>
+                    <li>PDF reports: player, goalkeeper, set piece, season</li>
+                    <li>Tags and competition level organization</li>
+                    <li>Backup and CSV export</li>
+                </ul>
+                <a href="https://goldenboot.mccanalytics.com" class="product-link">Learn more</a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon"><img src="images/sideline_icon_v2.png" alt="GoldenBoot Sideline"></div>
+                <h3>GoldenBoot Sideline</h3>
+                <div class="subtitle">Live Match Tracking</div>
+                <p>The sideline companion for game day. Track playing time, substitutions, and real-time statistics on your iPad during matches.</p>
+                <ul>
+                    <li>Live game clock and period tracking</li>
+                    <li>One-tap substitution management</li>
+                    <li>Real-time player and goalkeeper stats</li>
+                    <li>Syncs rosters and matches with GoldenBoot</li>
+                    <li>PDF match reports and sharing</li>
+                </ul>
+                <a href="https://goldenboot.mccanalytics.com" class="product-link">Learn more</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About MCC Analytics</h2>
+        <p>MCC Analytics is a data and analytics consulting company. We're passionate about helping people understand their data and turn it into actionable insights — whether that's on the pitch or in the boardroom.</p>
+        <p>GoldenBoot was born from our love of youth soccer and our belief that coaches deserve the same data-driven tools that professionals use — without the complexity.</p>
+        <p>From custom analytics solutions to our own apps, our mission is the same: make data accessible, useful, and easy to act on.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get in Touch</h2>
+        <p>Questions, feedback, or partnership inquiries:</p>
+        <p><a href="mailto:goldenboot@mccanalytics.com">goldenboot@mccanalytics.com</a></p>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://goldenboot.mccanalytics.com/privacy-policy.html">Privacy Policy</a>
+            <a href="https://goldenboot.mccanalytics.com/user-manual.html">User Manual</a>
+            <a href="mailto:goldenboot@mccanalytics.com">Support</a>
+        </div>
+        <p>&copy; 2026 MCC Analytics. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
