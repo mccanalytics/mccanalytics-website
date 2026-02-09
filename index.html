@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MCC Analytics - Data & Analytics Consulting</title>
-    <meta name="description" content="MCC Analytics builds smart tools for coaches and teams. Home of GoldenBoot and GoldenBoot Sideline for soccer statistics tracking.">
+    <meta name="description" content="MCC Analytics is a data and analytics consulting company helping small to medium businesses with reporting, dashboards, and data strategy. Home of GoldenBoot soccer stats tracking.">
     <style>
         :root {
             --gold: #D4AF37;
@@ -80,6 +80,55 @@
             color: var(--gray);
             max-width: 600px;
             margin: 0 auto;
+        }
+
+        /* Services */
+        .services {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 3rem;
+            color: var(--gray-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--dark-mid);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: border-color 0.3s, transform 0.2s;
+        }
+
+        .service-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .service-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 0.9rem;
         }
 
         /* Products */
@@ -260,6 +309,10 @@
                 font-size: 2.25rem;
             }
 
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
             .product-grid {
                 grid-template-columns: 1fr;
             }
@@ -280,6 +333,7 @@
     <nav>
         <a href="/"><img src="images/logov2_white.png" alt="MCC Analytics" class="logo"></a>
         <div>
+            <a href="#services">Services</a>
             <a href="#products">Products</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
@@ -287,8 +341,33 @@
     </nav>
 
     <section class="hero">
-        <h1>Smart Tools for <span>Coaches & Teams</span></h1>
-        <p>We build apps that help soccer coaches track performance, manage rosters, and make data-driven decisions.</p>
+        <h1>Data & Analytics <span>That Drive Results</span></h1>
+        <p>We help small to medium businesses make sense of their data — and build apps that put analytics in the hands of the people who need them.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Consulting Services</h2>
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon">&#128202;</div>
+                <h3>Dashboards & Reporting</h3>
+                <p>Custom dashboards and automated reports that give you clear visibility into your business metrics. Stop digging through spreadsheets — see what matters at a glance.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">&#128736;</div>
+                <h3>Data Engineering</h3>
+                <p>Clean up messy data, build reliable pipelines, and connect your systems so your data flows where it needs to go — accurately and on time.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">&#127919;</div>
+                <h3>Data Strategy</h3>
+                <p>Not sure where to start? We help you figure out what to track, how to organize it, and how to turn your data into decisions that grow your business.</p>
+            </div>
+
+        </div>
     </section>
 
     <section class="products" id="products">
