@@ -98,7 +98,7 @@
 
         .services-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
             gap: 1.5rem;
         }
 
@@ -334,6 +334,7 @@
         <a href="/"><img src="images/logov2_white.png" alt="MCC Analytics" class="logo"></a>
         <div>
             <a href="#services">Services</a>
+            <a href="/healthcare">Healthcare</a>
             <a href="#products">Products</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
@@ -366,6 +367,13 @@
                 <div class="service-icon">&#127919;</div>
                 <h3>Data Strategy</h3>
                 <p>Not sure where to start? We help you figure out what to track, how to organize it, and how to turn your data into decisions that grow your business.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">&#127973;</div>
+                <h3>Healthcare Consulting</h3>
+                <p>20 years of experience turning healthcare data into actionable intelligence. EMR optimization, clinical analytics, quality reporting, and revenue cycle insights.</p>
+                <p style="margin-top: 1rem;"><a href="/healthcare" class="product-link">Learn more</a></p>
             </div>
 
         </div>

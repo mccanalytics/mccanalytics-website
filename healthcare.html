@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Consulting - MCC Analytics</title>
+    <meta name="description" content="MCCAnalytics healthcare data consulting. 20 years of experience in EMR optimization, clinical analytics, quality reporting, revenue cycle analytics, and data governance for healthcare organizations.">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F5E6A3;
+            --dark: #1A1A2E;
+            --dark-mid: #16213E;
+            --dark-light: #0F3460;
+            --white: #FFFFFF;
+            --gray: #B0B0B0;
+            --gray-light: #E0E0E0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+            background-color: var(--dark);
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        nav a {
+            color: var(--gray-light);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 6rem 5% 4rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Section shared styles */
+        .section {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 3rem;
+            color: var(--gray-light);
+        }
+
+        /* What We Do - 6 cards */
+        .what-we-do-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .wwd-card {
+            background: var(--dark-mid);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: border-color 0.3s, transform 0.2s;
+        }
+
+        .wwd-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .wwd-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+            color: var(--gold);
+        }
+
+        .wwd-card p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .wwd-card ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .wwd-card ul li {
+            color: var(--gray-light);
+            font-size: 0.85rem;
+            padding: 0.25rem 0;
+        }
+
+        .wwd-card ul li::before {
+            content: "  ";
+            margin-right: 0.5rem;
+        }
+
+        /* How We Work - 4 engagement types */
+        .how-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .how-card {
+            background: var(--dark-mid);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: border-color 0.3s, transform 0.2s;
+        }
+
+        .how-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .how-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            color: var(--gold);
+        }
+
+        .how-card p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Why section */
+        .why {
+            padding: 4rem 5%;
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .why h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1.25rem;
+            color: var(--gray-light);
+        }
+
+        .why p {
+            color: var(--gray);
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        /* CTA */
+        .cta {
+            padding: 3rem 5%;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta p {
+            color: var(--gray);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cta a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .cta a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 5% 2rem;
+            color: var(--gray);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            max-width: 1200px;
+            margin: 2rem auto 0;
+        }
+
+        footer a {
+            color: var(--gray);
+            text-decoration: none;
+            margin: 0 0.75rem;
+        }
+
+        footer a:hover {
+            color: var(--gold);
+        }
+
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.25rem;
+            }
+
+            .what-we-do-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .how-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav a {
+                margin-left: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/"><img src="images/logov2_white.png" alt="MCC Analytics" class="logo"></a>
+        <div>
+            <a href="/#services">Services</a>
+            <a href="/healthcare">Healthcare</a>
+            <a href="/#products">Products</a>
+            <a href="/#about">About</a>
+            <a href="/#contact">Contact</a>
+            <a href="/wiki">Docs</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Healthcare <span>Data Consulting</span></h1>
+        <p>Healthcare organizations are sitting on mountains of data &mdash; clinical, financial, operational &mdash; yet many struggle to transform it into the insights that drive better outcomes, reduce costs, and improve performance. MCCAnalytics brings 20 years of hands-on experience building the reporting infrastructure, analytics platforms, and data strategies that leadership actually relies on.</p>
+    </section>
+
+    <section class="section">
+        <h2>What We Do</h2>
+        <div class="what-we-do-grid">
+
+            <div class="wwd-card">
+                <h3>EMR Data Strategy &amp; Optimization</h3>
+                <p>Unlock the full potential of your EMR investment.</p>
+                <ul>
+                    <li>Data warehouse design tailored to your EMR's data model</li>
+                    <li>Custom reports and dashboards using native tools</li>
+                    <li>Bridging clinical documentation and meaningful analytics</li>
+                    <li>Self-service reporting enablement for end users</li>
+                </ul>
+            </div>
+
+            <div class="wwd-card">
+                <h3>Business Intelligence &amp; Analytics</h3>
+                <p>We build BI environments that people actually use.</p>
+                <ul>
+                    <li>Enterprise dashboard strategy across clinical, financial, and operational domains</li>
+                    <li>Tool evaluation and implementation (Qlik, Power BI, Tableau)</li>
+                    <li>Data pipeline development from raw extracts to governed datasets</li>
+                    <li>Migration and modernization of legacy reporting</li>
+                </ul>
+            </div>
+
+            <div class="wwd-card">
+                <h3>Quality, Safety &amp; Regulatory</h3>
+                <p>Deep domain knowledge meets technical skill for compliance reporting.</p>
+                <ul>
+                    <li>CMS quality programs and value-based purchasing metrics</li>
+                    <li>AHRQ Patient Safety and Inpatient Quality Indicators</li>
+                    <li>Readmission reduction and length-of-stay analytics</li>
+                    <li>Sepsis, mortality, and harm event surveillance</li>
+                    <li>Joint Commission and state-level regulatory reporting</li>
+                </ul>
+            </div>
+
+            <div class="wwd-card">
+                <h3>Revenue Cycle &amp; Financial Analytics</h3>
+                <p>Connect clinical activity to the bottom line.</p>
+                <ul>
+                    <li>Charge capture integrity and revenue leakage identification</li>
+                    <li>Denial management and payer performance tracking</li>
+                    <li>Drug pricing, 340B program, and NDC-level cost analysis</li>
+                    <li>Physician productivity and compensation modeling</li>
+                    <li>Budget variance and service line trend analysis</li>
+                </ul>
+            </div>
+
+            <div class="wwd-card">
+                <h3>Operational &amp; Workforce Analytics</h3>
+                <p>See the right data at the right time for operational efficiency.</p>
+                <ul>
+                    <li>Patient flow, throughput, and capacity management</li>
+                    <li>Scheduling optimization and access analytics</li>
+                    <li>Staffing models and workforce utilization</li>
+                    <li>Supply chain and inventory analytics</li>
+                    <li>ED and perioperative performance</li>
+                </ul>
+            </div>
+
+            <div class="wwd-card">
+                <h3>Data Governance &amp; Training</h3>
+                <p>Build the people and process layer that makes analytics sustainable.</p>
+                <ul>
+                    <li>Governance framework: definitions, ownership, stewardship</li>
+                    <li>Report certification and validation processes</li>
+                    <li>End-user training and self-service enablement</li>
+                    <li>Documentation and knowledge transfer</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>How We Work</h2>
+        <div class="how-grid">
+
+            <div class="how-card">
+                <h3>Assessment &amp; Roadmap</h3>
+                <p>A focused evaluation of your current analytics maturity, data infrastructure, and reporting gaps, delivered with a prioritized action plan.</p>
+            </div>
+
+            <div class="how-card">
+                <h3>Project-Based Consulting</h3>
+                <p>Targeted engagements to build specific dashboards, reports, data pipelines, or solve defined analytical problems.</p>
+            </div>
+
+            <div class="how-card">
+                <h3>Embedded Analytics Support</h3>
+                <p>Ongoing partnership where we function as an extension of your team, providing senior-level BI expertise that's hard to hire and harder to retain.</p>
+            </div>
+
+            <div class="how-card">
+                <h3>Training &amp; Enablement</h3>
+                <p>Hands-on workshops and mentoring to upskill your internal analysts and report writers.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="why">
+        <h2>Why MCCAnalytics</h2>
+        <p>This isn't theoretical consulting from someone who read a whitepaper. This is 20 years of sitting in the meetings, building the reports, debugging the data, and learning what actually matters to the people making decisions in healthcare.</p>
+        <p>We understand the data models. We understand the workflows that generate the data. And we understand the questions that leaders need answered &mdash; because we've been answering them for two decades.</p>
+    </section>
+
+    <section class="cta">
+        <h2>Ready to Talk?</h2>
+        <p>Start a conversation about how we can help your organization get more from its data.</p>
+        <p><a href="mailto:info@mccanalytics.com">info@mccanalytics.com</a></p>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://goldenboot.mccanalytics.com/privacy-policy.html">Privacy Policy</a>
+            <a href="/wiki">Documentation</a>
+            <a href="mailto:goldenboot@mccanalytics.com">Support</a>
+        </div>
+        <p>&copy; 2026 MCC Analytics. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
