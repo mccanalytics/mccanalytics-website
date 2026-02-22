@@ -69,15 +69,14 @@
             width: 96px;
             height: 96px;
             border-radius: 22px;
-            background: #1E1E2E;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3.5rem;
-            font-weight: 700;
-            color: var(--accent);
             margin: 0 auto 1.5rem;
-            border: 2px solid var(--accent-dim);
+            overflow: hidden;
+        }
+
+        .hero-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .hero h1 {
@@ -386,7 +385,7 @@
     </nav>
 
     <section class="hero">
-        <div class="hero-icon">C</div>
+        <div class="hero-icon"><img src="images/codedb_icon.png" alt="CodeDB"></div>
         <h1>Code<span>DB</span></h1>
         <p class="tagline">A code editor that treats your files as a database. Define relationships, run SQL queries, and visualize your codebase as an interactive graph.</p>
         <div class="cta-row">
