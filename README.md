@@ -5,20 +5,14 @@ Main landing page for MCCAnalytics at `https://mccanalytics.com`: consulting ser
 ## Repo Structure
 
 ```
-index.html      → Landing page
-images/         → Logos and product icons
-webhook.php     → GitHub webhook handler (version-controlled copy)
+index.html       → Landing page
+healthcare.html  → Healthcare consulting
+privacy.html     → Privacy policy
+images/          → Logos
+CNAME            → Custom domain for GitHub Pages (added at the DNS switch)
 ```
 
 ## Deployment
 
-Pushes to `main` auto-deploy via GitHub webhook:
-
-1. Push to `main`
-2. GitHub sends webhook to `https://mccanalytics.com/webhook.php`
-3. Webhook runs `git pull` in `/home/jo7qy94ypdj1/public_html`
-4. Changes are live immediately
-
-## Related Repos
-
-- **[goldenboot-website](https://github.com/mccanalytics/goldenboot-website)** — GoldenBoot product page (deploys to `goldenboot.mccanalytics.com`)
+Served by **GitHub Pages** from `main` (root). A push to `main` is live within a minute or two.
+(Moved from GoDaddy cPanel hosting in 2026-12; the old `webhook.php` deploy is gone.)
