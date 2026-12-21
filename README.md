@@ -1,6 +1,6 @@
 # MCCAnalytics Website
 
-Main landing page for MCCAnalytics at `https://mccanalytics.com`. Showcases the GoldenBoot and Sideline soccer apps.
+Main landing page for MCCAnalytics at `https://mccanalytics.com`: consulting services, healthcare consulting and HDSubmit.
 
 ## Repo Structure
 
@@ -21,5 +21,4 @@ Pushes to `main` auto-deploy via GitHub webhook:
 
 ## Related Repos
 
-- **[mccanalytics-wiki](https://github.com/mccanalytics/mccanalytics-wiki)** — DokuWiki documentation (deploys to `/wiki/`)
 - **[goldenboot-website](https://github.com/mccanalytics/goldenboot-website)** — GoldenBoot product page (deploys to `goldenboot.mccanalytics.com`)

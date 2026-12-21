@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MCC Analytics - Data & Analytics Consulting</title>
-    <meta name="description" content="MCC Analytics is a data and analytics consulting company helping small to medium businesses with reporting, dashboards, and data strategy. Home of GoldenBoot soccer stats tracking.">
+    <meta name="description" content="MCC Analytics is a data and analytics consulting company helping small to medium businesses with reporting, dashboards, and data strategy.">
     <style>
         :root {
             --gold: #D4AF37;
@@ -131,89 +131,7 @@
             font-size: 0.9rem;
         }
 
-        /* Products */
-        .products {
-            padding: 4rem 5%;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .products h2 {
-            text-align: center;
-            font-size: 1.75rem;
-            margin-bottom: 3rem;
-            color: var(--gray-light);
-        }
-
-        .product-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .product-card {
-            background: var(--dark-mid);
-            border: 1px solid rgba(212, 175, 55, 0.15);
-            border-radius: 16px;
-            padding: 2.5rem;
-            transition: border-color 0.3s, transform 0.2s;
-        }
-
-        .product-card:hover {
-            border-color: rgba(212, 175, 55, 0.4);
-            transform: translateY(-2px);
-        }
-
-        .product-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 14px;
-            margin-bottom: 1.25rem;
-            overflow: hidden;
-        }
-
-        .product-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .product-card h3 {
-            font-size: 1.35rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .product-card .subtitle {
-            color: var(--gold);
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 1rem;
-        }
-
-        .product-card p {
-            color: var(--gray);
-            font-size: 0.95rem;
-            margin-bottom: 1.25rem;
-        }
-
-        .product-card ul {
-            list-style: none;
-            margin-bottom: 1.5rem;
-        }
-
-        .product-card ul li {
-            color: var(--gray-light);
-            font-size: 0.9rem;
-            padding: 0.3rem 0;
-        }
-
-        .product-card ul li::before {
-            content: "  ";
-            margin-right: 0.5rem;
-        }
-
+        /* Links */
         .product-link {
             display: inline-block;
             color: var(--gold);
@@ -313,10 +231,6 @@
                 grid-template-columns: 1fr;
             }
 
-            .product-grid {
-                grid-template-columns: 1fr;
-            }
-
             nav {
                 flex-direction: column;
                 gap: 1rem;
@@ -335,10 +249,8 @@
         <div>
             <a href="#services">Services</a>
             <a href="/healthcare.html">Healthcare</a>
-            <a href="#products">Products</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
-            <a href="/wiki">Docs</a>
         </div>
     </nav>
 
@@ -386,50 +298,10 @@
         </div>
     </section>
 
-    <section class="products" id="products">
-        <h2>Our Products</h2>
-        <div class="product-grid">
-
-            <div class="product-card">
-                <div class="product-icon"><img src="images/goldenboot_icon.png" alt="GoldenBoot"></div>
-                <h3>GoldenBoot</h3>
-                <div class="subtitle">Team Management & Live Match Tracking</div>
-                <p>The complete soccer platform for coaches. Manage rosters, record match stats, generate detailed reports, and track everything live from the touchline on game day.</p>
-                <ul>
-                    <li>Player roster and opponent management</li>
-                    <li>Match-by-match stat tracking</li>
-                    <li>Live game clock, substitutions, and real-time stats</li>
-                    <li>PDF reports: player, goalkeeper, set piece, season</li>
-                    <li>Tags and competition level organization</li>
-                    <li>Backup, CSV export, and PDF match sharing</li>
-                </ul>
-                <a href="https://goldenboot.mccanalytics.com" class="product-link">Learn more</a>
-            </div>
-
-            <div class="product-card">
-                <div class="product-icon"><img src="images/ndc_icon.png" alt="NDC Lookup"></div>
-                <h3>NDC Lookup</h3>
-                <div class="subtitle">Drug Database</div>
-                <p>Search and browse the FDA National Drug Code directory on your iPhone, iPad, or Mac. Fully offline with the complete NDC database built in.</p>
-                <ul>
-                    <li>Search by drug name, NDC, ingredient, or labeler</li>
-                    <li>Barcode scanning for instant drug lookup</li>
-                    <li>NDC format converter (10-digit / 11-digit)</li>
-                    <li>Filter by dosage form, route, DEA schedule</li>
-                    <li>CSV and JSON export via Share Sheet</li>
-                </ul>
-                <a href="mailto:support@mccanalytics.com" class="product-link">Contact for access</a>
-            </div>
-
-
-        </div>
-    </section>
-
     <section class="about" id="about">
         <h2>About MCC Analytics</h2>
-        <p>MCC Analytics is a data and analytics consulting company. We're passionate about helping people understand their data and turn it into actionable insights, whether that's on the pitch or in the boardroom.</p>
+        <p>MCC Analytics is a data and analytics consulting company. We're passionate about helping people understand their data and turn it into actionable insights.</p>
         <p>We work with small to medium businesses on all of their data needs, from building dashboards and automated reports to cleaning up messy data pipelines and making sense of the numbers that drive your business.</p>
-        <p>Our app GoldenBoot was born from our love of youth soccer and our belief that coaches deserve the same data-driven tools that professionals use, without the complexity.</p>
         <p>From custom analytics solutions to our own apps, our mission is the same: make data accessible, useful, and easy to act on.</p>
     </section>
 
@@ -437,16 +309,13 @@
         <h2>Get in Touch</h2>
         <p>Consulting inquiries:</p>
         <p><a href="mailto:info@mccanalytics.com">info@mccanalytics.com</a></p>
-        <p>GoldenBoot support:</p>
-        <p><a href="mailto:goldenboot@mccanalytics.com">goldenboot@mccanalytics.com</a></p>
-        <p>NDC Lookup support:</p>
+        <p>Support:</p>
         <p><a href="mailto:support@mccanalytics.com">support@mccanalytics.com</a></p>
     </section>
 
     <footer>
         <div class="footer-links">
             <a href="/privacy.html">Privacy Policy</a>
-            <a href="/wiki">Documentation</a>
             <a href="mailto:support@mccanalytics.com">Support</a>
         </div>
         <p>&copy; 2026 MCC Analytics. All rights reserved.</p>
